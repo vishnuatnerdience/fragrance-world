@@ -1,0 +1,10 @@
+.claude/
+.tmp/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+assets/reels/*.f*.webm
+assets/reels/*.f*.mp4

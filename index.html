@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fragrance World | Dubai Perfumery House</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%23c8f328'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' fill='%23111111' font-family='sans-serif' font-weight='800' font-size='44'>FW</text></svg>" />
+  <meta name="description" content="Fragrance World is the Dubai parent perfumery house behind French Avenue and Street Origins." />
+
+  <!-- Fonts: Anton (Condensed Hero Display) + Inter (Clean Formal UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css?v=3" />
+</head>
+<body>
+  <div class="page-transition" aria-hidden="true">
+    <span class="page-transition__brand">FRAGRANCE WORLD</span>
+  </div>
+
+  <!-- Image-Tracked Hover Preview -->
+  <div class="tracked-preview" aria-hidden="true">
+    <img loading="lazy" decoding="async" class="tracked-preview__img" src="https://frenchavenue.com/cdn/shop/files/5-2025-08-14T142448.941.jpg" alt="" />
+  </div>
+
+  <!-- Subtle Three.js Architectural Canvas -->
+  <canvas id="three-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Reference Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Fragrance World Home">
+        <img decoding="async" class="brand-logo__img" src="assets/fw-logo.webp" alt="Fragrance World" />
+      </a>
+
+      <nav class="nav-pill" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link is-active">Home</a>
+
+        <div class="nav-item">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false">
+            <span>Brands</span>
+            <span class="nav-caret" aria-hidden="true"></span>
+          </button>
+          <div class="nav-dropdown">
+            <a href="index.html#houses" class="nav-dropdown__link">
+              <span>Fragrance World</span>
+              <i data-lucide="arrow-up-right" style="width:14px;height:14px;"></i>
+            </a>
+            <a href="index.html#houses" class="nav-dropdown__link">
+              <span>French Avenue</span>
+              <i data-lucide="arrow-up-right" style="width:14px;height:14px;"></i>
+            </a>
+            <a href="index.html#houses" class="nav-dropdown__link">
+              <span>Street Origins</span>
+              <i data-lucide="arrow-up-right" style="width:14px;height:14px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <a href="about.html" class="nav-link">About Us</a>
+
+        <div class="nav-item">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false">
+            <span>Shop</span>
+            <span class="nav-caret" aria-hidden="true"></span>
+          </button>
+          <div class="nav-dropdown">
+            <a href="https://frenchavenue.com/" target="_blank" rel="noopener" class="nav-dropdown__link">
+              <span>French Avenue Store</span>
+              <i data-lucide="external-link" style="width:14px;height:14px;"></i>
+            </a>
+            <a href="https://streetorigins.co/" target="_blank" rel="noopener" class="nav-dropdown__link">
+              <span>Street Origins Store</span>
+              <i data-lucide="external-link" style="width:14px;height:14px;"></i>
+            </a>
+          </div>
+        </div>
+
+        <a href="contact.html" class="mobile-nav-cta">Contact us</a>
+      </nav>
+
+      <a href="contact.html" class="nav-cta">Contact us</a>
+
+      <button class="mobile-toggle" aria-label="Toggle Menu">
+        <i data-lucide="menu" style="width:20px;height:20px;"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Pixel-Matched Full-Screen Hero Carousel -->
+    <section class="hero-showcase">
+      <div class="hero-bg" id="hero-carousel">
+        <picture class="hero-slide is-active">
+          <source media="(max-width: 1120px)" srcset="assets/hero-bg-mobile-1.webp" />
+          <img decoding="async" fetchpriority="high" src="assets/hero-bg-1.webp" alt="Fragrance World: Signature Quartet" />
+        </picture>
+        <picture class="hero-slide">
+          <source media="(max-width: 1120px)" srcset="assets/hero-bg-mobile-2.webp" />
+          <img loading="lazy" decoding="async" src="assets/hero-bg-2.webp" alt="French Avenue: Extradose & Aromatix Collection" />
+        </picture>
+        <picture class="hero-slide">
+          <source media="(max-width: 1120px)" srcset="assets/hero-bg-mobile-3.webp" />
+          <img loading="lazy" decoding="async" src="assets/hero-bg-3.webp" alt="Street Origins: Contemporary Urban Collection" />
+        </picture>
+        <div class="hero-bg__scrim" aria-hidden="true"></div>
+      </div>
+
+      <!-- Hero Bottom-Left Typography & CTA (Enlarged) -->
+      <div class="container hero-content">
+        <div class="hero-left">
+          <div class="hero-proof" data-hero>
+            <div class="proof-meta" id="hero-proof-ticker" aria-live="polite">
+              <span class="proof-count" id="proof-title">Est. 1988</span>
+              <span class="proof-text" id="proof-subtitle">3+ decades of fragrance innovation</span>
+            </div>
+          </div>
+
+          <h1 class="hero-heading" data-hero>
+            Where Your<br />Scent Begins
+          </h1>
+
+          <p class="hero-sub" data-hero>
+            Discover luxury extraits and modern creations from French Avenue and Street Origins, distilled in Dubai for lasting presence and timeless craft.
+          </p>
+
+          <a href="#houses" class="hero-cta-pill" data-hero>
+            <span class="hero-cta-pill__label" data-text="Discover More">
+              <span>Discover More</span>
+            </span>
+            <span class="hero-cta-pill__circle" aria-hidden="true">
+              <i data-lucide="chevron-right" class="cta-arrow cta-arrow--out" style="width:20px;height:20px;"></i>
+              <i data-lucide="chevron-right" class="cta-arrow cta-arrow--in" style="width:20px;height:20px;"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Centered Hero Carousel Indicator Bars -->
+      <div class="hero-carousel-controls" aria-label="Hero slide controls">
+        <div class="carousel-dots" role="tablist" aria-label="Choose hero slide">
+          <button type="button" class="carousel-dot is-active" data-slide="0" aria-label="Slide 1"></button>
+          <button type="button" class="carousel-dot" data-slide="1" aria-label="Slide 2"></button>
+          <button type="button" class="carousel-dot" data-slide="2" aria-label="Slide 3"></button>
+        </div>
+      </div>
+      <!-- Prototype Notice Popup -->
+      <div id="bx-toast" class="bx-toast" role="status" aria-live="polite">
+        <span class="bx-toast__dot" aria-hidden="true"></span>
+        <span>This is not available in prototype</span>
+      </div>
+    </section>
+
+    <!-- Corporate Credentials Strip -->
+    <section class="stats-strip" aria-label="Fragrance World Key Figures">
+      <div class="container">
+        <div class="stats-strip__grid" data-reveal>
+          <div class="stats-strip__item">
+            <h2 class="stats-strip__title">Est. 1988</h2>
+            <p class="stats-strip__desc">3+ decades of fragrance innovation</p>
+          </div>
+
+          <div class="stats-strip__item">
+            <h2 class="stats-strip__title">150+ Countries</h2>
+            <p class="stats-strip__desc">60M+ units exported in the past year</p>
+          </div>
+
+          <div class="stats-strip__item">
+            <h2 class="stats-strip__title">75M+ Units</h2>
+            <p class="stats-strip__desc">Annual production capacity</p>
+          </div>
+
+          <div class="stats-strip__item">
+            <h2 class="stats-strip__title">Global Suppliers</h2>
+            <p class="stats-strip__desc">IFF, Givaudan, CPL Aromas, MANE, Robertet</p>
+          </div>
+        </div>
+      </div>
+      <!-- Prototype Notice Popup -->
+      <div id="bx-toast" class="bx-toast" role="status" aria-live="polite">
+        <span class="bx-toast__dot" aria-hidden="true"></span>
+        <span>This is not available in prototype</span>
+      </div>
+    </section>
+
+    <!-- Founder's Journey Section (Full-Screen: Heading -> Liquid Glass Quote Card -> Left Image / Right Story) -->
+    <section id="founder-journey" class="section founder-section">
+      <div class="container">
+        <div class="founder-head" data-reveal>
+          <span class="kicker">Heritage &amp; Leadership</span>
+          <h2 class="h1">Founder’s Journey</h2>
+        </div>
+
+        <!-- Quote Feature Directly Under Heading (Apple Liquid Glass) -->
+        <div class="founder-quote-card" data-reveal>
+          <div class="founder-quote-card__bg">
+            <img loading="lazy" decoding="async" src="assets/founder.webp" alt="" aria-hidden="true" />
+            <div class="founder-quote-card__scrim" aria-hidden="true"></div>
+          </div>
+
+          <div class="founder-quote-card__content">
+            <span class="founder-quote-card__mark" aria-hidden="true">“</span>
+            <blockquote class="founder-quote-card__text">
+              Work hard, stay honest, and build something that lasts.
+            </blockquote>
+            <div class="founder-quote-card__author">
+              <div class="founder-quote-card__meta">
+                <img loading="lazy" decoding="async" class="founder-quote-card__avatar" src="assets/founder.webp" alt="Poland Moosa Haji" />
+                <div>
+                  <div class="founder-quote-card__name">Poland Moosa Haji</div>
+                  <div class="founder-quote-card__title">Founder and Chairman of Fragrance World</div>
+                </div>
+              </div>
+              <a href="https://polandmoosa.com/" target="_blank" rel="noopener" class="founder-quote-card__site">
+                <span>polandmoosa.com</span>
+                <i data-lucide="arrow-up-right" style="width:14px;height:14px;"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Down Section: Left Image · Right Content -->
+        <div class="founder-grid">
+          <div class="founder-portrait-wrap" data-reveal>
+            <div class="founder-portrait-frame" data-parallax>
+              <img loading="lazy" decoding="async" src="assets/founder-journey.webp" alt="Poland Moosa, The King Of Perfume in Fragrance World Boutique" />
+              <div class="founder-caption">
+                <div>
+                  <div class="founder-caption__name">Poland Moosa Haji (Mr. Moidu P.V.)</div>
+                  <div class="founder-caption__role">Founder &amp; Chairman · Fragrance World</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="founder-story" data-reveal>
+            <div class="founder-body">
+              <p>
+                Arriving in the UAE in 1977, he began with an unwavering sense of purpose. Drawn to the art of trade, he built his name in Deira’s bustling markets, guided by integrity, perseverance, and a gift for understanding people. His early travels across Eastern Europe in the late 1980s marked the start of his global outlook, earning him the affectionate name “Poland Moosa Haji.”
+              </p>
+              <p>
+                In 2004, his passion found its true expression with the creation of <strong>Fragrance World</strong>, a brand born from craftsmanship, quality, and the belief that luxury should be accessible to all. What began as a trading venture soon evolved into an international enterprise, exporting to more than <strong>150+ countries</strong> and producing over <strong>75 million units annually</strong>.
+              </p>
+              <p class="founder-extra-desktop">
+                From humble beginnings in Kerala to becoming a respected name in the global fragrance industry, his journey has always been guided by trust, discipline, and an unmatched ability to build meaningful partnerships across borders, shaping a house that values people as deeply as progress.
+              </p>
+              <p class="founder-extra-desktop">
+                By uniting world-renowned fragrance houses in Grasse and Geneva with Dubai's enduring perfumery traditions, he established dedicated divisions including <strong>French Avenue</strong> and <strong>Street Origins</strong>, bringing distinct olfactory storytelling to collectors worldwide.
+              </p>
+              <p>
+                Today, under the leadership of his two sons as Co-CEOs, the Fragrance World legacy continues to grow, rooted in the same values of authenticity, innovation, and timeless elegance that have defined it from the very beginning.
+              </p>
+            </div>
+
+            <div class="founder-actions">
+              <a href="https://polandmoosa.com/" target="_blank" rel="noopener" class="founder-portfolio-btn">
+                <span>Visit polandmoosa.com</span>
+                <i data-lucide="arrow-up-right" style="width:16px;height:16px;"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bx-progress" aria-hidden="true"><span class="bx-progress__bar"></span></div>
+      </div>
+      <!-- Prototype Notice Popup -->
+      <div id="bx-toast" class="bx-toast" role="status" aria-live="polite">
+        <span class="bx-toast__dot" aria-hidden="true"></span>
+        <span>This is not available in prototype</span>
+      </div>
+    </section>
+
+    <!-- Theme-Matched Section 1A: Our Beliefs (Vision, Mission, Values) -->
+    <section id="beliefs" class="beliefs-section" aria-label="Our Beliefs">
+      <img loading="lazy" decoding="async" src="assets/hero-bg-2.webp" alt="" class="beliefs-stage__bg" aria-hidden="true" />
+      <div class="beliefs-stage__scrim" aria-hidden="true"></div>
+      <div class="beliefs-aura" aria-hidden="true"></div>
+
+      <div class="beliefs-inner">
+        <div class="beliefs-header" data-reveal>
+          <span class="beliefs-kicker">Our Philosophy</span>
+          <h2 class="beliefs-heading">Our Beliefs</h2>
+        </div>
+
+        <div class="beliefs-grid" data-reveal>
+          <article class="belief-box">
+            <span class="belief-box__num">01</span>
+            <h3 class="belief-box__title">Vision</h3>
+            <p class="belief-box__text">
+              To democratize the world of fragrance by making the art of perfumery accessible to everyone, everywhere.
+            </p>
+          </article>
+
+          <article class="belief-box">
+            <span class="belief-box__num">02</span>
+            <h3 class="belief-box__title">Mission</h3>
+            <p class="belief-box__text">
+              To craft exceptional scents that rival the finest niche creations, using globally sourced ingredients and meticulous craftsmanship, offered at accessible price points that redefine everyday luxury.
+            </p>
+          </article>
+
+          <article class="belief-box">
+            <span class="belief-box__num">03</span>
+            <h3 class="belief-box__title">Values</h3>
+            <p class="belief-box__text">
+              Our values are rooted in innovation, excellence, ethics, and versatility, guiding every creation and decision at Fragrance World.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Theme-Matched Section 1B: Our Presence (Full-Screen Dotted Gray & Green Map) -->
+    <section id="presence" class="presence-section" aria-label="Our Presence">
+      <div class="presence-header" data-reveal>
+        <div class="presence-intro">
+          <span class="kicker">Global Footprint</span>
+          <h2 class="presence-heading">Our Presence</h2>
+          <p class="presence-copy">
+            Headquartered in Dubai, Fragrance World reaches fragrance lovers across more than 150 countries through flagship boutiques, regional distributors, and international travel retail across six continents.
+          </p>
+        </div>
+
+        <div class="presence-meta">
+          <div class="presence-stats" aria-label="Global reach highlights">
+            <div class="presence-stat">
+              <span class="presence-stat__value">150+</span>
+              <span class="presence-stat__label">Countries Reached</span>
+            </div>
+            <div class="presence-stat">
+              <span class="presence-stat__value">6</span>
+              <span class="presence-stat__label">Continents</span>
+            </div>
+            <div class="presence-stat">
+              <span class="presence-stat__value">30+</span>
+              <span class="presence-stat__label">Years Heritage</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="presence-map-stage" data-reveal>
+        <canvas class="presence-canvas" data-presence-map aria-label="Dotted world map highlighting Fragrance World active countries in green"></canvas>
+      </div>
+    </section>
+
+    <!-- Our Brands: Full-Screen Scroll Showcase (Text Left, Bottles Right) -->
+    <section id="houses" class="brands-x" aria-label="Our Brands">
+      <div class="bx-stage">
+        <div class="bx-bg" aria-hidden="true">
+          <span class="bx-aura bx-aura--0 is-active"></span>
+          <span class="bx-aura bx-aura--1"></span>
+          <span class="bx-aura bx-aura--2"></span>
+          <span class="bx-grain"></span>
+        </div>
+
+        <div class="bx-grid">
+          <!-- LEFT: Full-Height Editorial Copy + Stacked Brand Image Cards -->
+          <div class="bx-left">
+            <div class="bx-header">
+              <div>
+                <span class="bx-kicker">Our Portfolio</span>
+                <h2 class="bx-heading">Our Brands</h2>
+              </div>
+            </div>
+
+            <div class="bx-copies">
+              <article class="bx-copy is-active" data-bx-copy="0">
+                <h3 class="bx-copy__title">Fragrance World</h3>
+                <p class="bx-copy__desc">
+                  Born in Dubai in 2004, Fragrance World is the flagship parent house uniting rich Arabian perfumery heritage with European artistry, exporting signature extraits to over 150 countries.
+                </p>
+                <a href="https://fragranceworld.ae/" target="_blank" rel="noopener" class="bx-copy__cta">
+                  <span>Visit fragranceworld.ae</span>
+                  <i data-lucide="arrow-up-right" style="width:16px;height:16px;"></i>
+                </a>
+              </article>
+
+              <article class="bx-copy" data-bx-copy="1">
+                <h3 class="bx-copy__title">French Avenue</h3>
+                <p class="bx-copy__desc">
+                  Our Dubai haute parfumerie maison celebrating high-concentration extraits, sculpted crystal flacons, and refined French-Arabian olfactory balance.
+                </p>
+                <a href="https://frenchavenue.com/" target="_blank" rel="noopener" class="bx-copy__cta">
+                  <span>Visit frenchavenue.com</span>
+                  <i data-lucide="arrow-up-right" style="width:16px;height:16px;"></i>
+                </a>
+              </article>
+
+              <article class="bx-copy" data-bx-copy="2">
+                <h3 class="bx-copy__title">Street Origins</h3>
+                <p class="bx-copy__desc">
+                  Contemporary urban perfumery crafted in the UAE for modern collectors, pairing crisp mineral citrus, vibrant florals, and bold textured woods in collectible editions.
+                </p>
+                <a href="https://streetorigins.co/" target="_blank" rel="noopener" class="bx-copy__cta">
+                  <span>Visit streetorigins.co</span>
+                  <i data-lucide="arrow-up-right" style="width:16px;height:16px;"></i>
+                </a>
+              </article>
+            </div>
+
+            <!-- Rounded White Brand Product Cards (5 per brand, synced with active brand) -->
+            <div class="bx-products-wrap">
+              <!-- Fragrance World Products -->
+              <div class="bx-products is-active" data-bx-products="0">
+                <button type="button" class="bx-prod-card" data-bx-prod>
+                  <span class="bx-prod-card__img"><img loading="lazy" decoding="async" src="assets/brands/fw-1.webp" alt="Violet Sapphire" /></span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">Violet Sapphire</span>
+                    <span class="bx-prod-card__price">AED 105</span>
+                  </span>
+                </button>
+                <button type="button" class="bx-prod-card" data-bx-prod>
+                  <span class="bx-prod-card__img"><img loading="lazy" decoding="async" src="assets/brands/fw-2.webp" alt="Signature Globe" /></span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">Signature Globe</span>
+                    <span class="bx-prod-card__price">AED 120</span>
+                  </span>
+                </button>
+                <button type="button" class="bx-prod-card" data-bx-prod>
+                  <span class="bx-prod-card__img"><img loading="lazy" decoding="async" src="assets/brands/fw-3.webp" alt="Barakkat Rouge 540" /></span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">Barakkat Rouge 540</span>
+                    <span class="bx-prod-card__price">AED 95</span>
+                  </span>
+                </button>
+                <button type="button" class="bx-prod-card" data-bx-prod>
+                  <span class="bx-prod-card__img"><img loading="lazy" decoding="async" src="https://frenchavenue.com/cdn/shop/files/1-2025-07-28T152522.612.jpg" alt="Royal Blend" /></span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">Royal Blend</span>
+                    <span class="bx-prod-card__price">AED 149</span>
+                  </span>
+                </button>
+                <a href="https://fragranceworld.ae/" target="_blank" rel="noopener" class="bx-prod-card bx-prod-card--more">
+                  <span class="bx-prod-card__img bx-prod-card__img--more">
+                    <span class="bx-prod-card__more-icon"><i data-lucide="arrow-up-right" style="width:22px;height:22px;"></i></span>
+                  </span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">See More</span>
+                    <span class="bx-prod-card__price">View all</span>
+                  </span>
+                </a>
+              </div>
+
+              <!-- French Avenue Products -->
+              <div class="bx-products" data-bx-products="1">
+                <button type="button" class="bx-prod-card" data-bx-prod>
+                  <span class="bx-prod-card__img"><img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0712/6220/8100/files/1-2026-12-08T155807.975.jpg?v=1796731129" alt="Eau De Brun" /></span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">Eau De Brun</span>
+                    <span class="bx-prod-card__price">AED 149</span>
+                  </span>
+                </button>
+                <button type="button" class="bx-prod-card" data-bx-prod>
+                  <span class="bx-prod-card__img"><img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0712/6220/8100/files/1_60.jpg?v=1769498515" alt="Aromatix Frostbite" /></span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">Aromatix Frostbite</span>
+                    <span class="bx-prod-card__price">AED 149</span>
+                  </span>
+                </button>
+                <button type="button" class="bx-prod-card" data-bx-prod>
+                  <span class="bx-prod-card__img"><img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0712/6220/8100/files/LBLEPDP.jpg?v=1770646312" alt="Liquid Brun Limited Edition" /></span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">Liquid Brun Ltd</span>
+                    <span class="bx-prod-card__price">AED 199</span>
+                  </span>
+                </button>
+                <button type="button" class="bx-prod-card" data-bx-prod>
+                  <span class="bx-prod-card__img"><img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0712/6220/8100/files/1-2026-09-12T181556.979.jpg?v=1789224794" alt="Prune Hypnos" /></span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">Prune Hypnos</span>
+                    <span class="bx-prod-card__price">AED 148</span>
+                  </span>
+                </button>
+                <a href="https://frenchavenue.com/" target="_blank" rel="noopener" class="bx-prod-card bx-prod-card--more">
+                  <span class="bx-prod-card__img bx-prod-card__img--more">
+                    <span class="bx-prod-card__more-icon"><i data-lucide="arrow-up-right" style="width:22px;height:22px;"></i></span>
+                  </span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">See More</span>
+                    <span class="bx-prod-card__price">View all</span>
+                  </span>
+                </a>
+              </div>
+
+              <!-- Street Origins Products -->
+              <div class="bx-products" data-bx-products="2">
+                <button type="button" class="bx-prod-card" data-bx-prod>
+                  <span class="bx-prod-card__img"><img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0681/0796/0497/files/2_3930b065-05fe-4de3-b524-a2edabf730de.png?v=1788791501" alt="Tokyo Kirei" /></span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">Tokyo Kirei</span>
+                    <span class="bx-prod-card__price">AED 155</span>
+                  </span>
+                </button>
+                <button type="button" class="bx-prod-card" data-bx-prod>
+                  <span class="bx-prod-card__img"><img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0681/0796/0497/files/2_f9d88985-3267-4161-b0a6-f25ed7cc4327.png?v=1788791504" alt="Seoul Fever" /></span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">Seoul Fever</span>
+                    <span class="bx-prod-card__price">AED 155</span>
+                  </span>
+                </button>
+                <button type="button" class="bx-prod-card" data-bx-prod>
+                  <span class="bx-prod-card__img"><img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0681/0796/0497/files/2_59bc7beb-d3d0-4d76-90d8-7dcd6252e330.png?v=1788791502" alt="Rio Beleza" /></span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">Rio Beleza</span>
+                    <span class="bx-prod-card__price">AED 155</span>
+                  </span>
+                </button>
+                <button type="button" class="bx-prod-card" data-bx-prod>
+                  <span class="bx-prod-card__img"><img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0681/0796/0497/files/1_1_7fa68ef0-4e57-4597-843c-65c8c12ec77b.jpg?v=1761046386" alt="That's London, Love" /></span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">That's London</span>
+                    <span class="bx-prod-card__price">AED 125</span>
+                  </span>
+                </button>
+                <a href="https://streetorigins.co/" target="_blank" rel="noopener" class="bx-prod-card bx-prod-card--more">
+                  <span class="bx-prod-card__img bx-prod-card__img--more">
+                    <span class="bx-prod-card__more-icon"><i data-lucide="arrow-up-right" style="width:22px;height:22px;"></i></span>
+                  </span>
+                  <span class="bx-prod-card__meta">
+                    <span class="bx-prod-card__name">See More</span>
+                    <span class="bx-prod-card__price">View all</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Mobile-only brand switcher -->
+            <div class="bx-mobile-tabs" role="tablist" aria-label="Choose brand">
+              <button type="button" class="bx-mtab is-active" data-bx-target="0">Fragrance World</button>
+              <button type="button" class="bx-mtab" data-bx-target="1">French Avenue</button>
+              <button type="button" class="bx-mtab" data-bx-target="2">Street Origins</button>
+            </div>
+          </div>
+
+          <!-- RIGHT: Scrolling 3D Bottle Trios -->
+          <div class="bx-right">
+            <div class="bx-bg-logos" aria-hidden="true">
+              <img decoding="async" src="assets/fw-logo.webp" alt="" class="bx-bg-logo bx-bg-logo--invert is-active" data-bx-bglogo="0" />
+              <img loading="lazy" decoding="async" src="assets/brands/fa-logo.webp" alt="" class="bx-bg-logo" data-bx-bglogo="1" />
+              <img loading="lazy" decoding="async" src="assets/brands/so-logo.webp" alt="" class="bx-bg-logo bx-bg-logo--invert" data-bx-bglogo="2" />
+            </div>
+
+            <div class="bx-visual">
+              <div class="bx-trio is-active" data-bx-trio="0">
+                <div class="bx-glow" aria-hidden="true"><span style="background:#8b5cf6"></span><span style="background:#f59e0b"></span><span style="background:#ef4444"></span></div>
+                <div class="bx-bottle bx-bottle--left"><img loading="lazy" decoding="async" src="assets/brands/fw-1.webp" alt="Fragrance World Violet Sapphire" /></div>
+                <div class="bx-bottle bx-bottle--center"><img loading="lazy" decoding="async" src="assets/brands/fw-2.webp" alt="Fragrance World Signature Globe" /></div>
+                <div class="bx-bottle bx-bottle--right"><img loading="lazy" decoding="async" src="assets/brands/fw-3.webp" alt="Fragrance World Barakkat Rouge 540" /></div>
+              </div>
+
+              <div class="bx-trio" data-bx-trio="1">
+                <div class="bx-glow" aria-hidden="true"><span style="background:#f59e0b"></span><span style="background:#b91c1c"></span><span style="background:#22d3ee"></span></div>
+                <div class="bx-bottle bx-bottle--left"><img loading="lazy" decoding="async" src="assets/brands/fa-1.webp" alt="French Avenue Papa Yeah!" /></div>
+                <div class="bx-bottle bx-bottle--center"><img loading="lazy" decoding="async" src="assets/brands/fa-2.webp" alt="French Avenue Prune Hypnos" /></div>
+                <div class="bx-bottle bx-bottle--right"><img loading="lazy" decoding="async" src="assets/brands/fa-3.webp" alt="French Avenue Vulcan Feu" /></div>
+              </div>
+
+              <div class="bx-trio" data-bx-trio="2">
+                <div class="bx-glow" aria-hidden="true"><span style="background:#22d3ee"></span><span style="background:#a855f7"></span><span style="background:#10b981"></span></div>
+                <div class="bx-bottle bx-bottle--left"><img loading="lazy" decoding="async" src="assets/brands/so-1.webp" alt="Street Origins Tokyo Kirei" /></div>
+                <div class="bx-bottle bx-bottle--center"><img loading="lazy" decoding="async" src="assets/brands/so-2.webp" alt="Street Origins Seoul Fever" /></div>
+                <div class="bx-bottle bx-bottle--right"><img loading="lazy" decoding="async" src="assets/brands/so-3.webp" alt="Street Origins Rio Beleza" /></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bx-progress" aria-hidden="true"><span class="bx-progress__bar"></span></div>
+      </div>
+
+      <!-- Invisible scroll steps driving the desktop transitions -->
+      <div class="bx-track" aria-hidden="true">
+        <div class="bx-step" data-bx-step="0"></div>
+        <div class="bx-step" data-bx-step="1"></div>
+        <div class="bx-step" data-bx-step="2"></div>
+      </div>
+      <!-- Prototype Notice Popup -->
+      <div id="bx-toast" class="bx-toast" role="status" aria-live="polite">
+        <span class="bx-toast__dot" aria-hidden="true"></span>
+        <span>This is not available in prototype</span>
+      </div>
+    </section>
+
+    <!-- Light Section 1B: Why Choose Our Perfumes (Editorial Overlapping Showcase) -->
+    <section id="why-choose" class="why-section" aria-label="Why Choose Our Perfumes">
+      <div class="container">
+        <div class="why-top" data-reveal>
+          <h2 class="why-heading">Why Choose Our Perfumes</h2>
+          <div class="why-arrows" aria-label="Navigate craftsmanship pillars">
+            <button type="button" class="why-arrow why-arrow--prev" aria-label="Previous pillar">
+              <i data-lucide="arrow-left" style="width:18px;height:18px;"></i>
+            </button>
+            <button type="button" class="why-arrow why-arrow--next" aria-label="Next pillar">
+              <i data-lucide="arrow-right" style="width:18px;height:18px;"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="why-stage">
+          <!-- Pillar 0 -->
+          <div class="why-panel is-active" data-why-panel="0">
+            <div class="why-photos">
+              <div class="why-photo why-photo--back">
+                <img loading="lazy" decoding="async" src="assets/card-french-avenue.webp" alt="French Avenue signature extrait" />
+              </div>
+              <div class="why-photo why-photo--front">
+                <img loading="lazy" decoding="async" src="https://tse4.mm.bing.net/th/id/OIP.U7TlhP4W2njnwpz74ma07wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="European Oils fragrance showcase" />
+              </div>
+            </div>
+            <div class="why-copy">
+              <h3 class="why-title">European Oils</h3>
+              <p class="why-desc">
+                Formulated in partnership with the world's leading fragrance houses including IFF, Givaudan, CPL Aromas, MANE, and Robertet. Every blend pairs rare Arabian resins with refined European perfumery precision.
+              </p>
+              <a href="about.html" class="why-cta">
+                <span>Learn More</span>
+                <span class="why-cta__circle" aria-hidden="true">
+                  <i data-lucide="chevron-right" style="width:15px;height:15px;"></i>
+                </span>
+              </a>
+            </div>
+            <div class="why-side">
+              <div class="why-photo why-photo--side">
+                <img loading="lazy" decoding="async" src="assets/card-street-origins.webp" alt="Street Origins botanicals" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar 1 -->
+          <div class="why-panel" data-why-panel="1">
+            <div class="why-photos">
+              <div class="why-photo why-photo--back">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0681/0796/0497/files/Lifestyle_80b0552f-d25c-4dce-afac-42bc1be5fd83.jpg?v=1777361212" alt="Vegas lifestyle fragrance shoot" />
+              </div>
+              <div class="why-photo why-photo--front">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0681/0796/0497/files/Lifestyle_374c16b1-8b59-421d-9d49-4d8b108e71fc.jpg?v=1777445457" alt="Venice lifestyle fragrance shoot" />
+              </div>
+            </div>
+            <div class="why-copy">
+              <h3 class="why-title">Extrait Longevity</h3>
+              <p class="why-desc">
+                Designed for commanding all-day projection, our Eau de Parfum and Extrait de Parfum creations undergo extended maceration to lock in rich top, heart, and base notes from first spray to dry-down.
+              </p>
+              <a href="about.html" class="why-cta">
+                <span>Learn More</span>
+                <span class="why-cta__circle" aria-hidden="true">
+                  <i data-lucide="chevron-right" style="width:15px;height:15px;"></i>
+                </span>
+              </a>
+            </div>
+            <div class="why-side">
+              <div class="why-photo why-photo--side">
+                <img loading="lazy" decoding="async" src="assets/bestseller-bg.webp" alt="Dubai luxury perfume flatlay" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="why-panel" data-why-panel="2">
+            <div class="why-photos">
+              <div class="why-photo why-photo--back">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0681/0796/0497/files/Lifestyle_3f8befa7-14e1-41b9-bd97-368d1fa45046.jpg?v=1777361435" alt="New York lifestyle flacon" />
+              </div>
+              <div class="why-photo why-photo--front">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0681/0796/0497/files/Lifestyle_ef6009d3-30d1-4c3c-a8ea-f578cbec7460.jpg?v=1777446020" alt="Paris lifestyle collector bottle" />
+              </div>
+            </div>
+            <div class="why-copy">
+              <h3 class="why-title">Sculpted Flacons</h3>
+              <p class="why-desc">
+                Each bottle is crafted as an architectural keepsake, combining heavy-base crystal glass, custom metallic caps, embossed plaques, and tactile presentation boxes built to stand out on every vanity.
+              </p>
+              <a href="about.html" class="why-cta">
+                <span>Learn More</span>
+                <span class="why-cta__circle" aria-hidden="true">
+                  <i data-lucide="chevron-right" style="width:15px;height:15px;"></i>
+                </span>
+              </a>
+            </div>
+            <div class="why-side">
+              <div class="why-photo why-photo--side">
+                <img loading="lazy" decoding="async" src="assets/hero-bg-2.webp" alt="French Avenue sculpted flacons" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="why-panel" data-why-panel="3">
+            <div class="why-photos">
+              <div class="why-photo why-photo--back">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0681/0796/0497/files/Lifestyle_94399bba-c62f-4a2b-acaa-65ded76cbb40.jpg?v=1777352488" alt="Rise and Bling Dubai lifestyle" />
+              </div>
+              <div class="why-photo why-photo--front">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0681/0796/0497/files/Lifestyle_61733eeb-f548-4f55-b068-144ff6291f2e.jpg?v=1777352116" alt="Skin Sand and Santorini lifestyle" />
+              </div>
+            </div>
+            <div class="why-copy">
+              <h3 class="why-title">Global Scale</h3>
+              <p class="why-desc">
+                From our Dubai manufacturing hub established in 1988, Fragrance World produces over 75 million units annually and distributes signature collections across more than 150 countries worldwide.
+              </p>
+              <a href="about.html" class="why-cta">
+                <span>Learn More</span>
+                <span class="why-cta__circle" aria-hidden="true">
+                  <i data-lucide="chevron-right" style="width:15px;height:15px;"></i>
+                </span>
+              </a>
+            </div>
+            <div class="why-side">
+              <div class="why-photo why-photo--side">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0681/0796/0497/files/Lifestyle_75e18258-e13d-4c49-ba25-3cc6a4945b96.jpg?v=1787035720" alt="Sweet Reflection Paris lifestyle" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-tabs-wrap">
+          <span class="why-tabs-indicator" aria-hidden="true"></span>
+          <div class="why-tabs" role="tablist" aria-label="Craftsmanship highlights">
+            <button type="button" class="why-tab is-active" data-why-tab="0" role="tab" aria-selected="true">European Oils</button>
+            <button type="button" class="why-tab" data-why-tab="1" role="tab" aria-selected="false">Extrait Longevity</button>
+            <button type="button" class="why-tab" data-why-tab="2" role="tab" aria-selected="false">Sculpted Flacons</button>
+            <button type="button" class="why-tab" data-why-tab="3" role="tab" aria-selected="false">Global Scale</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Light Section 1C: Instagram Reels Carousel (5s Auto-Advance) -->
+    <section id="reels" class="reels-section" aria-label="Fragrance World Instagram Reels">
+      <div class="reels-inner">
+        <div class="reels-top" data-reveal>
+          <h2 class="reels-heading">Explore Our Instagram Reels</h2>
+          <div class="reels-arrows" aria-label="Navigate reels">
+            <button type="button" class="reels-arrow reels-arrow--prev" aria-label="Previous reel">
+              <i data-lucide="arrow-left" style="width:18px;height:18px;"></i>
+            </button>
+            <button type="button" class="reels-arrow reels-arrow--next" aria-label="Next reel">
+              <i data-lucide="arrow-right" style="width:18px;height:18px;"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="reels-viewport">
+          <div class="reels-track">
+            <article class="reel-card is-active" data-reel-card="0">
+              <div class="reel-card__head">
+                <span class="reel-card__badge" aria-hidden="true"><i data-lucide="instagram" style="width:16px;height:16px;"></i></span>
+                <h3 class="reel-card__title">Beautyworld ME 2025</h3>
+              </div>
+              <div class="reel-card__media">
+                <video data-src="assets/reels/reel-5.mp4" muted loop playsinline preload="none"></video>
+              </div>
+            </article>
+
+            <article class="reel-card" data-reel-card="1">
+              <div class="reel-card__head">
+                <span class="reel-card__badge" aria-hidden="true"><i data-lucide="instagram" style="width:16px;height:16px;"></i></span>
+                <h3 class="reel-card__title">INIZIO Campaign</h3>
+              </div>
+              <div class="reel-card__media">
+                <video data-src="assets/reels/reel-6.mp4" muted loop playsinline preload="none"></video>
+              </div>
+            </article>
+
+            <article class="reel-card" data-reel-card="2">
+              <div class="reel-card__head">
+                <span class="reel-card__badge" aria-hidden="true"><i data-lucide="instagram" style="width:16px;height:16px;"></i></span>
+                <h3 class="reel-card__title">Cafe N' Cream</h3>
+              </div>
+              <div class="reel-card__media">
+                <video data-src="assets/reels/reel-7.mp4" muted loop playsinline preload="none"></video>
+              </div>
+            </article>
+
+            <article class="reel-card" data-reel-card="3">
+              <div class="reel-card__head">
+                <span class="reel-card__badge" aria-hidden="true"><i data-lucide="instagram" style="width:16px;height:16px;"></i></span>
+                <h3 class="reel-card__title">Tokyo Kirei</h3>
+              </div>
+              <div class="reel-card__media">
+                <video data-src="assets/reels/reel-1.mp4" muted loop playsinline preload="none"></video>
+              </div>
+            </article>
+
+            <article class="reel-card" data-reel-card="4">
+              <div class="reel-card__head">
+                <span class="reel-card__badge" aria-hidden="true"><i data-lucide="instagram" style="width:16px;height:16px;"></i></span>
+                <h3 class="reel-card__title">Rio Beleza</h3>
+              </div>
+              <div class="reel-card__media">
+                <video data-src="assets/reels/reel-2.mp4" muted loop playsinline preload="none"></video>
+              </div>
+            </article>
+
+            <article class="reel-card" data-reel-card="5">
+              <div class="reel-card__head">
+                <span class="reel-card__badge" aria-hidden="true"><i data-lucide="instagram" style="width:16px;height:16px;"></i></span>
+                <h3 class="reel-card__title">Seoul Fever</h3>
+              </div>
+              <div class="reel-card__media">
+                <video data-src="assets/reels/reel-3.mp4" muted loop playsinline preload="none"></video>
+              </div>
+            </article>
+
+            <article class="reel-card" data-reel-card="6">
+              <div class="reel-card__head">
+                <span class="reel-card__badge" aria-hidden="true"><i data-lucide="instagram" style="width:16px;height:16px;"></i></span>
+                <h3 class="reel-card__title">SO UAE Drop</h3>
+              </div>
+              <div class="reel-card__media">
+                <video data-src="assets/reels/reel-4.mp4" muted loop playsinline preload="none"></video>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Light Section 1D: Our Bestseller (Interactive Hotspot Showcase) -->
+    <section id="bestseller" class="bs-section" aria-label="Our Bestseller">
+      <div class="bs-wrap">
+        <div class="bs-banner" data-reveal>
+          <img loading="lazy" decoding="async" src="assets/card-french-avenue.webp" alt="French Avenue Bestseller Collection" class="bs-banner__img" />
+          <div class="bs-banner__scrim" aria-hidden="true"></div>
+
+          <div class="bs-overlay">
+            <h2 class="bs-heading">Our Bestseller</h2>
+            <a href="#houses" class="bs-cta">
+              <span>View All Collections</span>
+              <span class="bs-cta__circle" aria-hidden="true">
+                <i data-lucide="chevron-right" style="width:15px;height:15px;"></i>
+              </span>
+            </a>
+          </div>
+
+          <!-- Hotspot 1: Liquid Brun -->
+          <div class="bs-spot is-open" style="left: 34%; top: 30%;" data-bs-spot>
+            <div class="bs-card">
+              <div class="bs-card__thumb">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0712/6220/8100/files/1-2025-07-28T152522.612.jpg?v=1753701977" alt="Liquid Brun" />
+              </div>
+              <div class="bs-card__info">
+                <h3 class="bs-card__title">Liquid Brun</h3>
+                <span class="bs-card__price">AED 125.00</span>
+                <button type="button" class="bs-card__link" data-bx-prod>View product detail <span aria-hidden="true">-&gt;</span></button>
+              </div>
+              <button type="button" class="bs-card__bag" aria-label="Add Liquid Brun to bag" data-bx-prod>
+                <i data-lucide="shopping-bag" style="width:15px;height:15px;"></i>
+              </button>
+            </div>
+            <button type="button" class="bs-dot" aria-label="Toggle Liquid Brun details"></button>
+          </div>
+
+          <!-- Hotspot 2: Azzure Aoud -->
+          <div class="bs-spot is-open" style="left: 50%; top: 76%;" data-bs-spot>
+            <div class="bs-card">
+              <div class="bs-card__thumb">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0712/6220/8100/files/1_5c461680-477f-40bc-82c8-257168539226.jpg?v=1751978424" alt="Azzure Aoud" />
+              </div>
+              <div class="bs-card__info">
+                <h3 class="bs-card__title">Azzure Aoud</h3>
+                <span class="bs-card__price">AED 125.00</span>
+                <button type="button" class="bs-card__link" data-bx-prod>View product detail <span aria-hidden="true">-&gt;</span></button>
+              </div>
+              <button type="button" class="bs-card__bag" aria-label="Add Azzure Aoud to bag" data-bx-prod>
+                <i data-lucide="shopping-bag" style="width:15px;height:15px;"></i>
+              </button>
+            </div>
+            <button type="button" class="bs-dot" aria-label="Toggle Azzure Aoud details"></button>
+          </div>
+
+          <!-- Hotspot 3 (Desktop): Vulcan Baie -->
+          <div class="bs-spot bs-spot--desktop is-open" style="left: 22%; top: 58%;" data-bs-spot>
+            <div class="bs-card">
+              <div class="bs-card__thumb">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0712/6220/8100/files/1-2025-08-14T141703.485.jpg?v=1755166667" alt="Vulcan Baie" />
+              </div>
+              <div class="bs-card__info">
+                <h3 class="bs-card__title">Vulcan Baie</h3>
+                <span class="bs-card__price">AED 134.00</span>
+                <button type="button" class="bs-card__link" data-bx-prod>View product detail <span aria-hidden="true">-&gt;</span></button>
+              </div>
+              <button type="button" class="bs-card__bag" aria-label="Add Vulcan Baie to bag" data-bx-prod>
+                <i data-lucide="shopping-bag" style="width:15px;height:15px;"></i>
+              </button>
+            </div>
+            <button type="button" class="bs-dot" aria-label="Toggle Vulcan Baie details"></button>
+          </div>
+
+          <!-- Hotspot 4 (Desktop): Chaos Extrait -->
+          <div class="bs-spot bs-spot--desktop is-open" style="left: 65%; top: 32%;" data-bs-spot>
+            <div class="bs-card">
+              <div class="bs-card__thumb">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0712/6220/8100/files/1-2025-08-14T135715.830.jpg?v=1755165475" alt="Chaos Extrait" />
+              </div>
+              <div class="bs-card__info">
+                <h3 class="bs-card__title">Chaos Extrait</h3>
+                <span class="bs-card__price">AED 148.00</span>
+                <button type="button" class="bs-card__link" data-bx-prod>View product detail <span aria-hidden="true">-&gt;</span></button>
+              </div>
+              <button type="button" class="bs-card__bag" aria-label="Add Chaos Extrait to bag" data-bx-prod>
+                <i data-lucide="shopping-bag" style="width:15px;height:15px;"></i>
+              </button>
+            </div>
+            <button type="button" class="bs-dot" aria-label="Toggle Chaos Extrait details"></button>
+          </div>
+
+          <!-- Hotspot 5 (Desktop): Vulcan Sable -->
+          <div class="bs-spot bs-spot--desktop is-open" style="left: 76%; top: 72%;" data-bs-spot>
+            <div class="bs-card">
+              <div class="bs-card__thumb">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0712/6220/8100/files/1_7c27d338-53d1-45a6-9f41-3db1abd75ce0.jpg?v=1751985834" alt="Vulcan Sable" />
+              </div>
+              <div class="bs-card__info">
+                <h3 class="bs-card__title">Vulcan Sable</h3>
+                <span class="bs-card__price">AED 134.00</span>
+                <button type="button" class="bs-card__link" data-bx-prod>View product detail <span aria-hidden="true">-&gt;</span></button>
+              </div>
+              <button type="button" class="bs-card__bag" aria-label="Add Vulcan Sable to bag" data-bx-prod>
+                <i data-lucide="shopping-bag" style="width:15px;height:15px;"></i>
+              </button>
+            </div>
+            <button type="button" class="bs-dot" aria-label="Toggle Vulcan Sable details"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Light Section 1E: Our Popular Products Carousel -->
+    <section id="popular" class="pop-section" aria-label="Our Popular Products">
+      <div class="pop-inner">
+        <div class="pop-top" data-reveal>
+          <h2 class="pop-heading">Our Popular Products</h2>
+          <div class="pop-arrows" aria-label="Navigate popular products">
+            <button type="button" class="pop-arrow pop-arrow--prev" aria-label="Previous product">
+              <i data-lucide="arrow-left" style="width:18px;height:18px;"></i>
+            </button>
+            <button type="button" class="pop-arrow pop-arrow--next" aria-label="Next product">
+              <i data-lucide="arrow-right" style="width:18px;height:18px;"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="pop-viewport">
+          <div class="pop-track">
+            <article class="pop-card" data-pop-card>
+              <div class="pop-card__media">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0712/6220/8100/files/1-2026-12-08T155807.975.jpg?v=1796731129" alt="Eau De Brun" />
+                <button type="button" class="pop-card__bag" aria-label="Quick add Eau De Brun" data-bx-prod>
+                  <i data-lucide="shopping-bag" style="width:16px;height:16px;"></i>
+                </button>
+              </div>
+              <div class="pop-card__meta">
+                <div>
+                  <div class="pop-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                  <h3 class="pop-card__title">Eau De Brun</h3>
+                  <span class="pop-card__brand">French Avenue</span>
+                </div>
+                <div class="pop-card__pricing">
+                  <span class="pop-card__old">AED 179.00</span>
+                  <span class="pop-card__price">AED 149.00</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="pop-card" data-pop-card>
+              <div class="pop-card__media">
+                <span class="pop-hot" aria-label="Hot Item"><span>HOT<br />ITEM</span></span>
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0712/6220/8100/files/1-2026-09-12T181556.979.jpg?v=1789224794" alt="Prune Hypnos" />
+                <button type="button" class="pop-card__bag" aria-label="Quick add Prune Hypnos" data-bx-prod>
+                  <i data-lucide="shopping-bag" style="width:16px;height:16px;"></i>
+                </button>
+              </div>
+              <div class="pop-card__meta">
+                <div>
+                  <div class="pop-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                  <h3 class="pop-card__title">Prune Hypnos</h3>
+                  <span class="pop-card__brand">French Avenue</span>
+                </div>
+                <div class="pop-card__pricing">
+                  <span class="pop-card__old">AED 185.00</span>
+                  <span class="pop-card__price">AED 148.00</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="pop-card" data-pop-card>
+              <div class="pop-card__media">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0681/0796/0497/files/2_3930b065-05fe-4de3-b524-a2edabf730de.png?v=1788791501" alt="Tokyo Kirei" />
+                <button type="button" class="pop-card__bag" aria-label="Quick add Tokyo Kirei" data-bx-prod>
+                  <i data-lucide="shopping-bag" style="width:16px;height:16px;"></i>
+                </button>
+              </div>
+              <div class="pop-card__meta">
+                <div>
+                  <div class="pop-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                  <h3 class="pop-card__title">Tokyo Kirei</h3>
+                  <span class="pop-card__brand">Street Origins</span>
+                </div>
+                <div class="pop-card__pricing">
+                  <span class="pop-card__old">AED 185.00</span>
+                  <span class="pop-card__price">AED 155.00</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="pop-card" data-pop-card>
+              <div class="pop-card__media">
+                <img loading="lazy" decoding="async" src="assets/brands/fw-1-card.webp" alt="Violet Sapphire" />
+                <button type="button" class="pop-card__bag" aria-label="Quick add Violet Sapphire" data-bx-prod>
+                  <i data-lucide="shopping-bag" style="width:16px;height:16px;"></i>
+                </button>
+              </div>
+              <div class="pop-card__meta">
+                <div>
+                  <div class="pop-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                  <h3 class="pop-card__title">Violet Sapphire</h3>
+                  <span class="pop-card__brand">Fragrance World</span>
+                </div>
+                <div class="pop-card__pricing">
+                  <span class="pop-card__old">AED 135.00</span>
+                  <span class="pop-card__price">AED 105.00</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="pop-card" data-pop-card>
+              <div class="pop-card__media">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0712/6220/8100/files/LBLEPDP.jpg?v=1770646312" alt="Liquid Brun Limited Edition" />
+                <button type="button" class="pop-card__bag" aria-label="Quick add Liquid Brun Limited Edition" data-bx-prod>
+                  <i data-lucide="shopping-bag" style="width:16px;height:16px;"></i>
+                </button>
+              </div>
+              <div class="pop-card__meta">
+                <div>
+                  <div class="pop-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                  <h3 class="pop-card__title">Liquid Brun Ltd</h3>
+                  <span class="pop-card__brand">French Avenue</span>
+                </div>
+                <div class="pop-card__pricing">
+                  <span class="pop-card__old">AED 239.00</span>
+                  <span class="pop-card__price">AED 199.00</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="pop-card" data-pop-card>
+              <div class="pop-card__media">
+                <img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/0681/0796/0497/files/2_f9d88985-3267-4161-b0a6-f25ed7cc4327.png?v=1788791504" alt="Seoul Fever" />
+                <button type="button" class="pop-card__bag" aria-label="Quick add Seoul Fever" data-bx-prod>
+                  <i data-lucide="shopping-bag" style="width:16px;height:16px;"></i>
+                </button>
+              </div>
+              <div class="pop-card__meta">
+                <div>
+                  <div class="pop-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                  <h3 class="pop-card__title">Seoul Fever</h3>
+                  <span class="pop-card__brand">Street Origins</span>
+                </div>
+                <div class="pop-card__pricing">
+                  <span class="pop-card__old">AED 185.00</span>
+                  <span class="pop-card__price">AED 155.00</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="pop-card" data-pop-card>
+              <div class="pop-card__media">
+                <img loading="lazy" decoding="async" src="https://frenchavenue.com/cdn/shop/files/1-2025-07-28T152522.612.jpg" alt="Royal Blend" />
+                <button type="button" class="pop-card__bag" aria-label="Quick add Royal Blend" data-bx-prod>
+                  <i data-lucide="shopping-bag" style="width:16px;height:16px;"></i>
+                </button>
+              </div>
+              <div class="pop-card__meta">
+                <div>
+                  <div class="pop-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                  <h3 class="pop-card__title">Royal Blend</h3>
+                  <span class="pop-card__brand">Fragrance World</span>
+                </div>
+                <div class="pop-card__pricing">
+                  <span class="pop-card__old">AED 179.00</span>
+                  <span class="pop-card__price">AED 149.00</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Light Section 1F: Explore Categories (3x2 Grid, Dark Featured Card) -->
+    <section id="categories" class="cat-section" aria-label="Explore Categories">
+      <div class="cat-inner">
+        <h2 class="cat-heading" data-reveal>Explore Categories</h2>
+
+        <div class="cat-grid" data-reveal>
+          <article class="cat-card">
+            <span class="cat-card__icon" aria-hidden="true"><i data-lucide="droplets" style="width:18px;height:18px;"></i></span>
+            <h3 class="cat-card__title">Extrait de Parfum</h3>
+            <p class="cat-card__desc">High-concentration signature extraits crafted in Dubai.</p>
+            <button type="button" class="cat-card__cta" data-bx-prod>
+              <span>Shop Now</span>
+              <span class="cat-card__circle" aria-hidden="true"><i data-lucide="chevron-right" style="width:14px;height:14px;"></i></span>
+            </button>
+          </article>
+
+          <article class="cat-card cat-card--dark">
+            <span class="cat-card__icon" aria-hidden="true"><i data-lucide="flame" style="width:18px;height:18px;"></i></span>
+            <h3 class="cat-card__title">Oud &amp; Amber</h3>
+            <p class="cat-card__desc">Rich Arabian agarwood, saffron, and warm golden resin blends.</p>
+            <button type="button" class="cat-card__cta" data-bx-prod>
+              <span>Shop Now</span>
+              <span class="cat-card__circle" aria-hidden="true"><i data-lucide="chevron-right" style="width:14px;height:14px;"></i></span>
+            </button>
+          </article>
+
+          <article class="cat-card">
+            <span class="cat-card__icon" aria-hidden="true"><i data-lucide="flower-2" style="width:18px;height:18px;"></i></span>
+            <h3 class="cat-card__title">Floral &amp; Musk</h3>
+            <p class="cat-card__desc">Luminous white florals balanced with velvety cashmere musk.</p>
+            <button type="button" class="cat-card__cta" data-bx-prod>
+              <span>Shop Now</span>
+              <span class="cat-card__circle" aria-hidden="true"><i data-lucide="chevron-right" style="width:14px;height:14px;"></i></span>
+            </button>
+          </article>
+
+          <article class="cat-card">
+            <span class="cat-card__icon" aria-hidden="true"><i data-lucide="sparkles" style="width:18px;height:18px;"></i></span>
+            <h3 class="cat-card__title">Urban Editions</h3>
+            <p class="cat-card__desc">Contemporary street-inspired scents from our SO UAE house.</p>
+            <button type="button" class="cat-card__cta" data-bx-prod>
+              <span>Shop Now</span>
+              <span class="cat-card__circle" aria-hidden="true"><i data-lucide="chevron-right" style="width:14px;height:14px;"></i></span>
+            </button>
+          </article>
+
+          <article class="cat-card">
+            <span class="cat-card__icon" aria-hidden="true"><i data-lucide="waves" style="width:18px;height:18px;"></i></span>
+            <h3 class="cat-card__title">Citrus &amp; Marine</h3>
+            <p class="cat-card__desc">Crisp Mediterranean bergamot, neroli, and mineral breeze.</p>
+            <button type="button" class="cat-card__cta" data-bx-prod>
+              <span>Shop Now</span>
+              <span class="cat-card__circle" aria-hidden="true"><i data-lucide="chevron-right" style="width:14px;height:14px;"></i></span>
+            </button>
+          </article>
+
+          <article class="cat-card">
+            <span class="cat-card__icon" aria-hidden="true"><i data-lucide="gift" style="width:18px;height:18px;"></i></span>
+            <h3 class="cat-card__title">Discovery Sets</h3>
+            <p class="cat-card__desc">Curated presentation boxes and collector discovery editions.</p>
+            <button type="button" class="cat-card__cta" data-bx-prod>
+              <span>Shop Now</span>
+              <span class="cat-card__circle" aria-hidden="true"><i data-lucide="chevron-right" style="width:14px;height:14px;"></i></span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Light Section 1G: Community Reviews Collage -->
+    <section id="community" class="comm-section" aria-label="Here is what our community say">
+      <div class="comm-inner">
+        <h2 class="comm-heading" data-reveal>Here Is What Our Community Say</h2>
+
+        <div class="comm-collage" data-reveal>
+          <div class="comm-tile comm-tile--1">
+            <img loading="lazy" decoding="async" src="assets/community/creator-1.webp" alt="Fragrance World creator review" />
+            <span class="comm-react comm-react--blue" aria-hidden="true"><i data-lucide="thumbs-up" style="width:14px;height:14px;"></i></span>
+          </div>
+
+          <div class="comm-tile comm-tile--2">
+            <img loading="lazy" decoding="async" src="assets/community/creator-2.webp" alt="French Avenue creator showcase" />
+            <span class="comm-react comm-react--red" aria-hidden="true"><i data-lucide="heart" style="width:14px;height:14px;"></i></span>
+          </div>
+
+          <div class="comm-bubble comm-bubble--1">
+            <span class="comm-bubble__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <p class="comm-bubble__text">Only sell high quality product. Will repurchase here</p>
+          </div>
+
+          <div class="comm-tile comm-tile--3">
+            <img loading="lazy" decoding="async" src="assets/community/creator-3.webp" alt="Liquid Brun creator reel" />
+            <span class="comm-react comm-react--red" aria-hidden="true"><i data-lucide="heart" style="width:14px;height:14px;"></i></span>
+          </div>
+
+          <div class="comm-tile comm-tile--4">
+            <img loading="lazy" decoding="async" src="assets/community/creator-4.webp" alt="Fragrance collector review" />
+          </div>
+
+          <div class="comm-bubble comm-bubble--2">
+            <span class="comm-bubble__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <p class="comm-bubble__text">Fast response. Fast Shipping</p>
+          </div>
+
+          <div class="comm-tile comm-tile--5">
+            <img loading="lazy" decoding="async" src="assets/community/creator-5.webp" alt="Dubai perfume creator" />
+            <span class="comm-react comm-react--blue" aria-hidden="true"><i data-lucide="thumbs-up" style="width:14px;height:14px;"></i></span>
+          </div>
+
+          <div class="comm-bubble comm-bubble--3">
+            <span class="comm-bubble__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <p class="comm-bubble__text">The best online store ever!</p>
+          </div>
+
+          <div class="comm-tile comm-tile--6">
+            <img loading="lazy" decoding="async" src="assets/community/creator-6.webp" alt="Signature extrait creator" />
+          </div>
+
+          <div class="comm-bubble comm-bubble--4">
+            <span class="comm-bubble__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <p class="comm-bubble__text">Very Convenience! Love it!</p>
+          </div>
+
+          <div class="comm-tile comm-tile--7">
+            <img loading="lazy" decoding="async" src="assets/community/creator-7.webp" alt="Global fragrance enthusiast" />
+            <span class="comm-react comm-react--red" aria-hidden="true"><i data-lucide="heart" style="width:14px;height:14px;"></i></span>
+          </div>
+        </div>
+
+        <p class="comm-desc" data-reveal>
+          Trusted by fragrance enthusiasts and collectors across more than 150 countries, our extraits are celebrated for remarkable sillage, artisanal bottles, and accessible Dubai luxury.
+        </p>
+
+        <button type="button" class="comm-cta" data-bx-prod>
+          <span>View All Reviews</span>
+          <span class="comm-cta__circle" aria-hidden="true"><i data-lucide="chevron-right" style="width:15px;height:15px;"></i></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Light Section 1H: Discount Offer Newsletter Banner -->
+    <section id="discount-offer" class="offer-section" aria-label="Discount Offer">
+      <div class="offer-wrap">
+        <div class="offer-banner" data-reveal>
+          <img decoding="async" fetchpriority="high" src="assets/hero-bg-1.webp" alt="Fragrance World Signature Collection" class="offer-banner__img" />
+          <div class="offer-banner__scrim" aria-hidden="true"></div>
+
+          <div class="offer-content">
+            <h2 class="offer-heading">Be The First Who Get Our Discount Offer</h2>
+            <form class="offer-form" id="offer-form">
+              <input type="email" class="offer-input" placeholder="Enter your email address" aria-label="Enter your email address" required />
+              <button type="submit" class="offer-submit">
+                <span>Subscribe</span>
+                <span class="offer-submit__circle" aria-hidden="true"><i data-lucide="chevron-right" style="width:15px;height:15px;"></i></span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Hero Forest-Green Luxury Footer -->
+  <footer class="fw-footer">
+    <div class="fw-footer__inner">
+      <div class="fw-footer__grid">
+        <div class="fw-footer__brand">
+          <a href="index.html" class="fw-footer__logo" aria-label="Fragrance World">
+            <img decoding="async" src="assets/fw-logo.webp" alt="Fragrance World" />
+          </a>
+          <p class="fw-footer__tagline">
+            Parent perfumery house rooted in Dubai since 1988, uniting Arabian heritage with European artistry across 150+ countries.
+          </p>
+          <div class="fw-footer__socials" aria-label="Social Media">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.87.24-1.46 1.5-1.46h1.6V4.96c-.28-.04-1.23-.12-2.34-.12-2.32 0-3.9 1.42-3.9 4.02V11H7.7v3h2.66v8h3.14Z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/fragranceworldofficial/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@fragranceworldofficial" target="_blank" rel="noopener" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.2 28.6 28.6 0 0 0 2 12a28.6 28.6 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.6 28.6 0 0 0 22 12a28.6 28.6 0 0 0-.42-4.81ZM10 15.1V8.9L15.4 12 10 15.1Z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="fw-footer__col">
+          <div class="fw-footer__label">Explore</div>
+          <ul class="fw-footer__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="index.html#beliefs">Our Beliefs</a></li>
+            <li><a href="index.html#presence">Global Presence</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="fw-footer__col">
+          <div class="fw-footer__label">Maisons</div>
+          <ul class="fw-footer__list">
+            <li><a href="https://fragranceworld.ae/" target="_blank" rel="noopener">Fragrance World</a></li>
+            <li><a href="https://frenchavenue.com/" target="_blank" rel="noopener">French Avenue</a></li>
+            <li><a href="https://streetorigins.co/" target="_blank" rel="noopener">Street Origins</a></li>
+            <li><a href="index.html#popular">Shop Popular</a></li>
+          </ul>
+        </div>
+
+        <div class="fw-footer__col">
+          <div class="fw-footer__label">Headquarters</div>
+          <ul class="fw-footer__list fw-footer__list--static">
+            <li>Dubai, United Arab Emirates</li>
+            <li>concierge@fragranceworld.ae</li>
+            <li>+971 4 512 8900</li>
+          </ul>
+          <a href="contact.html" class="fw-footer__cta">
+            <span>Contact Us</span>
+            <span class="fw-footer__cta-dot" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="fw-footer__watermark" aria-hidden="true">FRAGRANCE WORLD</div>
+
+      <div class="fw-footer__bottom">
+        <span>2026 Fragrance World Trading LLC | All Rights Reserved</span>
+        <span class="fw-footer__credit">Prototype by <a href="https://nerdience.com" target="_blank" rel="noopener">Nerdience</a></span>
+        <div class="fw-footer__legal">
+          <a href="#privacy" data-preview-missing="Privacy Policy">Privacy Policy</a>
+          <a href="#terms" data-preview-missing="Terms Of Service">Terms Of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External Libraries -->
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+
+  <!-- Project Scripts -->
+  <script src="js/three-scene.js?v=2" defer></script>
+  <script src="js/main.js?v=2" defer></script>
+</body>
+</html>
